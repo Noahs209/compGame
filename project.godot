@@ -13,7 +13,7 @@ config_version=5
 config/name="12-6-26"
 run/main_scene="uid://cxe5tlu66bsuv"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://pics/icon.svg"
 
 [display]
 
