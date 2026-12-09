@@ -1,34 +1,29 @@
 [gd_scene format=3 uid="uid://cxe5tlu66bsuv"]
 
 [ext_resource type="PackedScene" uid="uid://jf3f3dvqrerm" path="res://scenes/player.tscn" id="1_014kd"]
-[ext_resource type="PackedScene" uid="uid://djiffkdv3n5xo" path="res://scenes/enemy.tscn" id="2_bswci"]
+[ext_resource type="Texture2D" uid="uid://c0hbjrjcplokn" path="res://pics/icon.svg" id="3_5xbjy"]
 [ext_resource type="PackedScene" uid="uid://tuxv7pf1prm2" path="res://scenes/pause_screen.tscn" id="3_rus8k"]
 
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_0yd1l"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0yd1l"]
+size = Vector2(124, 125)
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_0yd1l"]
-
-[node name="level1" type="Node3D" unique_id=252591853]
-
-[node name="floor" type="StaticBody3D" parent="." unique_id=1608480886]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1672060497]
-shape = SubResource("WorldBoundaryShape3D_0yd1l")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1920039763]
-transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
-mesh = SubResource("PlaneMesh_0yd1l")
-
-[node name="player" parent="." unique_id=753064530 instance=ExtResource("1_014kd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=572175892]
-transform = Transform3D(1, 0, 0, 0, -0.008295962, 0.9999656, 0, -0.9999656, -0.008295962, 0, 6.3073664, 0)
-
-[node name="enemy" parent="." unique_id=207368416 instance=ExtResource("2_bswci")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5066257, 1.000001, -3.0735397)
+[node name="level1" type="Node2D" unique_id=239795273]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=833330934]
 
 [node name="pauseScreen" parent="CanvasLayer" unique_id=284568597 instance=ExtResource("3_rus8k")]
 process_mode = 3
+visible = false
+
+[node name="player" parent="." unique_id=1795516865 instance=ExtResource("1_014kd")]
+position = Vector2(557, 351)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1068256779]
+position = Vector2(558, 672)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1149641716]
+texture = ExtResource("3_5xbjy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=76340235]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_0yd1l")

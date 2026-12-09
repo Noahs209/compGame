@@ -1,19 +1,16 @@
 [gd_scene format=3 uid="uid://jf3f3dvqrerm"]
 
 [ext_resource type="Script" uid="uid://jr062sp0cib5" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://c0hbjrjcplokn" path="res://pics/icon.svg" id="2_g2els"]
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_0yd1l"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0yd1l"]
+size = Vector2(126, 124)
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0yd1l"]
-
-[node name="player" type="CharacterBody3D" unique_id=753064530 groups=["player"]]
+[node name="player" type="CharacterBody2D" unique_id=1795516865]
 script = ExtResource("1_3vyb7")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=192909737]
-mesh = SubResource("CapsuleMesh_0yd1l")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=67687510]
+texture = ExtResource("2_g2els")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1860734821]
-shape = SubResource("CapsuleShape3D_0yd1l")
-
-[node name="Camera3D" type="Camera3D" parent="." unique_id=5555354]
-transform = Transform3D(1, 0, 0, 0, 0.98480767, 0.17364816, 0, -0.17364816, 0.98480767, 0, 0.8917273, 0)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=8899867]
+shape = SubResource("RectangleShape2D_0yd1l")

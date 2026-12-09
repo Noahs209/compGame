@@ -1,24 +1,24 @@
 [gd_scene format=3 uid="uid://djiffkdv3n5xo"]
 
-[ext_resource type="Script" uid="uid://bfl8m048fip8s" path="res://scripts/enemy.gd" id="1_7p1mj"]
+[ext_resource type="Texture2D" uid="uid://c0hbjrjcplokn" path="res://pics/icon.svg" id="1_7p1mj"]
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_0yd1l"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0yd1l"]
+size = Vector2(123, 123)
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0yd1l"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kps3k"]
+size = Vector2(126, 126)
 
-[node name="enemy" type="CharacterBody3D" unique_id=207368416]
-script = ExtResource("1_7p1mj")
+[node name="enemy" type="CharacterBody2D" unique_id=1875485642]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1806049633]
-mesh = SubResource("CapsuleMesh_0yd1l")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1588261321]
+texture = ExtResource("1_7p1mj")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2126665046]
-shape = SubResource("CapsuleShape3D_0yd1l")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2125390768]
+position = Vector2(0.5, -0.5)
+shape = SubResource("RectangleShape2D_0yd1l")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=1891418169]
+[node name="Area2D" type="Area2D" parent="." unique_id=999701623]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1464177379]
-transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 0, 0, 0)
-shape = SubResource("CapsuleShape3D_0yd1l")
-
-[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=166565098]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_kps3k")
