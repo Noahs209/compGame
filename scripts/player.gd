@@ -9,6 +9,9 @@ func _ready() -> void:
 	# Keep the cursor visible but trapped inside the window
 	Input.mouse_mode = Input.MOUSE_MODE_CONFINED
 
+func _exit_tree() -> void:
+	# Runs when the player is removed, including on a scene change
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _unhandled_input(event: InputEvent) -> void:
 	# Esc frees the mouse

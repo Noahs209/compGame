@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cxe5tlu66bsuv"]
 
 [ext_resource type="PackedScene" uid="uid://jf3f3dvqrerm" path="res://scenes/player.tscn" id="1_014kd"]
+[ext_resource type="PackedScene" uid="uid://djiffkdv3n5xo" path="res://scenes/enemy.tscn" id="2_bswci"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_0yd1l"]
 
@@ -22,3 +23,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=572175892]
 transform = Transform3D(1, 0, 0, 0, -0.008295962, 0.9999656, 0, -0.9999656, -0.008295962, 0, 6.3073664, 0)
+
+[node name="enemy" parent="." unique_id=207368416 instance=ExtResource("2_bswci")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5066257, 1.000001, -3.0735397)
