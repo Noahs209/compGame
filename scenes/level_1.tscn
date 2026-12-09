@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://jf3f3dvqrerm" path="res://scenes/player.tscn" id="1_014kd"]
 [ext_resource type="PackedScene" uid="uid://djiffkdv3n5xo" path="res://scenes/enemy.tscn" id="2_bswci"]
+[ext_resource type="PackedScene" uid="uid://tuxv7pf1prm2" path="res://scenes/pause_screen.tscn" id="3_rus8k"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_0yd1l"]
 
@@ -26,3 +27,8 @@ transform = Transform3D(1, 0, 0, 0, -0.008295962, 0.9999656, 0, -0.9999656, -0.0
 
 [node name="enemy" parent="." unique_id=207368416 instance=ExtResource("2_bswci")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5066257, 1.000001, -3.0735397)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=833330934]
+
+[node name="pauseScreen" parent="CanvasLayer" unique_id=284568597 instance=ExtResource("3_rus8k")]
+process_mode = 3

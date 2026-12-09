@@ -13,14 +13,6 @@ func _exit_tree() -> void:
 	# Runs when the player is removed, including on a scene change
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
-func _unhandled_input(event: InputEvent) -> void:
-	# Esc frees the mouse
-	if event.is_action_pressed("ui_cancel"):
-		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	# Clicking captures it again
-	elif event is InputEventMouseButton and event.pressed:
-		Input.mouse_mode = Input.MOUSE_MODE_CONFINED
-
 
 func _physics_process(delta: float) -> void:
 	var steer := get_mouse_steering()
