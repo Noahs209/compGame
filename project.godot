@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="12-6-26"
-run/main_scene="uid://cxe5tlu66bsuv"
+run/main_scene="uid://cqk6dcpue5net"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://pics/icon.svg"
 

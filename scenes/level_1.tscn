@@ -1,3 +1,24 @@
 [gd_scene format=3 uid="uid://cxe5tlu66bsuv"]
 
-[node name="level1" type="Node2D" unique_id=1277925316]
+[ext_resource type="PackedScene" uid="uid://jf3f3dvqrerm" path="res://scenes/player.tscn" id="1_014kd"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_0yd1l"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_0yd1l"]
+
+[node name="level1" type="Node3D" unique_id=252591853]
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=1608480886]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1672060497]
+shape = SubResource("WorldBoundaryShape3D_0yd1l")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=1920039763]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
+mesh = SubResource("PlaneMesh_0yd1l")
+
+[node name="player" parent="." unique_id=753064530 instance=ExtResource("1_014kd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=572175892]
+transform = Transform3D(1, 0, 0, 0, -0.008295962, 0.9999656, 0, -0.9999656, -0.008295962, 0, 6.3073664, 0)
