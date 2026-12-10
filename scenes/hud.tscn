@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://b3lxd4wkru1yu"]
+
+[ext_resource type="Script" uid="uid://58aj2fkn31bd" path="res://scripts/hud.gd" id="1_ahhtf"]
+[ext_resource type="Texture2D" uid="uid://c05fmf3ny6bf" path="res://pics/heart.webp" id="2_oo0fn"]
+[ext_resource type="Texture2D" uid="uid://8cuk74ol44fe" path="res://pics/BrokenHeart.webp" id="3_5ysmq"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1675733304]
+script = ExtResource("1_ahhtf")
+heart_full = ExtResource("2_oo0fn")
+heart_empty = ExtResource("3_5ysmq")
+
+[node name="root" type="Control" parent="." unique_id=1667924019]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="hearts" type="HBoxContainer" parent="root" unique_id=469565550]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="heart1" type="TextureRect" parent="root/hearts" unique_id=1327154147]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("2_oo0fn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="heart2" type="TextureRect" parent="root/hearts" unique_id=1063381915]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("2_oo0fn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="heart3" type="TextureRect" parent="root/hearts" unique_id=1773882598]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("2_oo0fn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="inventory" type="HBoxContainer" parent="root" unique_id=2134947096]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="slot1" type="PanelContainer" parent="root/inventory" unique_id=941938586]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="icon" type="TextureRect" parent="root/inventory/slot1" unique_id=415740531]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="slot2" type="PanelContainer" parent="root/inventory" unique_id=1944526353]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="icon" type="TextureRect" parent="root/inventory/slot2" unique_id=483441575]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="slot3" type="PanelContainer" parent="root/inventory" unique_id=1337254580]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="icon" type="TextureRect" parent="root/inventory/slot3" unique_id=1719840207]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="slot4" type="PanelContainer" parent="root/inventory" unique_id=1941921553]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="icon" type="TextureRect" parent="root/inventory/slot4" unique_id=1314481559]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5

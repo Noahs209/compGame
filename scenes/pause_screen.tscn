@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bm2jdq4uqte0d" path="res://scripts/pause_screen.gd" id="1_gchx3"]
 
 [node name="pauseScreen" type="CanvasLayer" unique_id=284568597]
+layer = 2
 script = ExtResource("1_gchx3")
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=427332978]
@@ -17,9 +18,11 @@ offset_right = 20.0
 offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=547735492]
 layout_mode = 2
+mouse_filter = 2
 
 [node name="resumeButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=166379692]
 layout_mode = 2
@@ -33,6 +36,7 @@ text = "Quit to Main Menu"
 
 [node name="ColorRect" type="ColorRect" parent="CenterContainer" unique_id=1427956508]
 layout_mode = 2
+mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/resumeButton" to="." method="_on_resume_button_pressed"]
