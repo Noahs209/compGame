@@ -29,3 +29,19 @@ func add_item(item_name: String, icon: Texture2D) -> bool:
 			inventory_changed.emit()
 			return true
 	return false  # inventory full
+
+
+func has_item(item_name: String) -> bool:
+	for item in slots:
+		if item != null and item["name"] == item_name:
+			return true
+	return false
+
+
+func remove_item(item_name: String) -> bool:
+	for i in SLOT_COUNT:
+		if slots[i] != null and slots[i]["name"] == item_name:
+			slots[i] = null
+			inventory_changed.emit()
+			return true
+	return false

@@ -6,6 +6,8 @@ extends Area2D
 
 func _ready() -> void:
 	input_pickable = true  # on by default, but worth knowing
+	if icon == null and has_node("Sprite2D"):
+		icon = $Sprite2D.texture
 
 
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
