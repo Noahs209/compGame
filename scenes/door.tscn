@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://tan337dd13l6"]
+
+[ext_resource type="Script" uid="uid://bvck23ayp4h7t" path="res://scripts/door.gd" id="1_uvdjg"]
+[ext_resource type="Texture2D" uid="uid://8hqxbngknby8" path="res://pics/door.png" id="2_uvdjg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0yd1l"]
+size = Vector2(183, 229)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kps3k"]
+size = Vector2(185, 232)
+
+[node name="door" type="StaticBody2D" unique_id=1707400441]
+script = ExtResource("1_uvdjg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=660460576]
+texture = ExtResource("2_uvdjg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1355932366]
+position = Vector2(-0.5, -8.5)
+shape = SubResource("RectangleShape2D_0yd1l")
+
+[node name="interact" type="Area2D" parent="." unique_id=121014359]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interact" unique_id=1294681642]
+position = Vector2(-0.5, -8)
+shape = SubResource("RectangleShape2D_kps3k")
+
+[connection signal="body_entered" from="interact" to="." method="_on_interact_body_entered"]
