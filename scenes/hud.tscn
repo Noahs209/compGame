@@ -20,8 +20,10 @@ mouse_filter = 2
 
 [node name="hearts" type="HBoxContainer" parent="root" unique_id=469565550]
 layout_mode = 1
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = 169.0
+offset_bottom = 57.0
 mouse_filter = 2
 theme_override_constants/separation = 8
 
@@ -56,9 +58,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -20.0
-offset_top = -40.0
-offset_right = 20.0
+offset_left = -143.0
+offset_top = -77.0
+offset_right = 143.0
+offset_bottom = -13.0
 grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
@@ -107,3 +110,16 @@ layout_mode = 2
 mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
+
+[node name="countDownLabel" type="Label" parent="root" unique_id=1118015685]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 13.0
+offset_right = 20.0
+offset_bottom = 36.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1

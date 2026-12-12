@@ -24,3 +24,25 @@ func _update_slots() -> void:
 		var icon: TextureRect = slots[i].get_node("icon")
 		var item = GameState.slots[i]
 		icon.texture = item["icon"] if item != null else null
+
+@onready var countdown_label: Label = $root/countDownLabel
+
+var spawn_timer: Timer
+
+
+func set_countdown_timer(timer: Timer) -> void:
+	spawn_timer = timer
+
+
+func _process(_delta: float) -> void:
+	if spawn_timer == null:
+		return
+
+	if spawn_timer.is_stopped():
+		countdown_label.text = "Enemies incoming!"
+		return
+
+	var total := int(ceil(spawn_timer.time_left))
+	var minutes := total / 60
+	var seconds := total % 60
+	countdown_label.text = "Enemies in %d:%02d" % [minutes, seconds]

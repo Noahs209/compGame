@@ -11,6 +11,7 @@ func _ready() -> void:
 	GameState.reset()
 	start_delay.timeout.connect(_on_start_delay_timeout)
 	spawn_timer.timeout.connect(_on_spawn_timer_timeout)
+	$HUD.set_countdown_timer(start_delay)
 
 
 func _on_start_delay_timeout() -> void:
